@@ -3,6 +3,7 @@
 
 # 摄像头实时人脸特征描述子计算 / Real-time face descriptor computing
 
+import utils.session
 import dlib         # 人脸识别的库 Dlib
 import cv2          # 图像处理的库 OpenCV
 import time
